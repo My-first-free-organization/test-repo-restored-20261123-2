@@ -1,11 +1,4 @@
 # Changelog
 
-## 1.0.0
-- Structured logging
-- Config from env
-
-## 0.2.0
-- Health endpoint and tests
-
-## 0.1.0
-- HTTP server
+## Sprint 164
+- test-repo-restored-20261123-2: maintenance and dependency updates (2026-12-05 08:23)
